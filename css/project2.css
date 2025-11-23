@@ -1,0 +1,22 @@
+#text{
+    transition: .5s;
+}
+
+#text:hover{
+background-color: aqua;
+}
+button{
+    transition: .5s !important;
+}
+button:hover{
+    transform:scale(1.1) ;
+}
+.ineer_photo{
+    background-image: url(../photo/Guitar.png);
+    width: 40%;
+    height: 350px;
+ }
+
+.ineer_photo i{
+    cursor: pointer;
+}
